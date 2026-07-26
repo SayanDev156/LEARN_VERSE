@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Dilip Kumar Deb",
+    "email": "abhaykumardeb2004@gmail.com",
+    "role": "Student",
+    "password": "b0ef076c56901e94b07c0480fdca4e250e1f0fa4e80310f86e3c4fc2556c3511"
+  },
+  {
+    "id": 2,
+    "name": "Updated Profile Name",
+    "email": "testflow@example.com",
+    "role": "Teacher",
+    "password": "7e6e0c3079a08c5cc6036789b57e951f65f82383913ba1a49ae992544f1b4b6e"
+  },
+  {
+    "id": 3,
+    "name": "Abhay Kumar Deb",
+    "email": "ramadeb125@gmail.com",
+    "role": "Student",
+    "password": "6fec2a9601d5b3581c94f2150fc07fa3d6e45808079428354b868e412b76e6bb"
+  },
+  {
+    "id": 4,
+    "name": "Test User",
+    "email": "testuser1784319237@example.com",
+    "role": "Student",
+    "password": "6fec2a9601d5b3581c94f2150fc07fa3d6e45808079428354b868e412b76e6bb"
+  },
+  {
+    "id": 5,
+    "name": "John Smith Jr.",
+    "email": "johnsmith@example.com",
+    "role": "Teacher",
+    "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f"
+  },
+  {
+    "id": 6,
+    "name": "Abhay Kumar Deb",
+    "email": "debabhay004@gmail.com",
+    "role": "Student",
+    "password": "b0ef076c56901e94b07c0480fdca4e250e1f0fa4e80310f86e3c4fc2556c3511"
+  }
+]
